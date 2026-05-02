@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-dash-bg: #F4F5F7;
+  --color-dash-sidebar: #101828;
+  --color-dash-accent: #0067FF;
+  --color-dash-success: #079455;
+  --color-dash-border: #D0D5DD;
+  --color-dash-ink: #1D2939;
+  --color-dash-muted: #475467;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased bg-dash-bg text-dash-ink selection:bg-dash-accent/10 selection:text-dash-accent;
+  }
+}
+
+@layer components {
+  .dash-card {
+    @apply bg-white border border-dash-border rounded-xl p-6 shadow-sm;
+  }
+  
+  .dash-title {
+    @apply text-base font-semibold text-dash-ink mb-5 flex justify-between items-center;
+  }
+
+  .dash-input {
+    @apply w-full px-3 py-2.5 border border-dash-border rounded-md font-mono text-[13px] focus:ring-2 focus:ring-dash-accent/20 focus:border-dash-accent outline-none transition-all;
+  }
+
+  .dash-btn-primary {
+    @apply w-full bg-dash-accent text-white px-4 py-3 rounded-md font-semibold text-sm hover:brightness-110 active:scale-[0.98] transition-all disabled:opacity-50;
+  }
+
+  .dash-grid {
+    @apply w-full border-collapse;
+  }
+
+  .dash-grid th {
+    @apply text-left text-[11px] uppercase text-dash-muted font-semibold p-3 border-b border-dash-border tracking-wider;
+  }
+
+  .dash-grid td {
+    @apply p-3 text-[13px] border-b border-gray-50 text-dash-ink;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CertiChain",
+  "description": "Decentralized Certificate Verification System powered by Polygon and IPFS",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["blockchain", "pwa", "ipfs"]
+}
